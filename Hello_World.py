@@ -1,0 +1,1 @@
+print("Hello World") #Used to print any value
